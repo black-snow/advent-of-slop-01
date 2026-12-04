@@ -1,29 +1,27 @@
-# My Advent of AI Slop entry
+# Living fishtank
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Day 1 of [Advent of AI Slop](https://advent-of-slop.quesma.com): an animated fishtank to which you add fish
+from your drawings. Press **Draw a fish**, draw anything, press **Done**, and the drawing swims.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Play: <https://black-snow.github.io/advent-of-slop-01/>
 
-## Publishing
+## How to play
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+- **Draw a fish** (bottom left) opens the drawing pad.
+- Pick a colour and a brush size, draw, then **Done** releases the drawing as a fish. **Cancel** throws it
+  away, **Clear** starts over.
+- Fish swim to the right: draw the head on the right.
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+## Sources
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+None. The water, light rays, sand, weeds, bubbles and the three stand-in fish are all drawn in code.
 
-## More
+## How it was made
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
+Built in one session on 2026-12-04 with the `omp` coding agent and Qwen 4 35B (Unsloth, 4-bit quantised,
+KV cache q8). Token usage was not tracked.
 
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+## Commands
 
 ```sh
 pnpm install
